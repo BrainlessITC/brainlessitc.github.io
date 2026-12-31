@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>brainlessitc — Android apps &amp; WordPress plugins</title>
-<meta name="description" content="brainlessitc is a small independent studio making simple Android apps and focused WordPress / WooCommerce plugins.">
+<title>brainlessitc — Android apps, WordPress plugins &amp; printables</title>
+<meta name="description" content="brainlessitc is a small independent studio making simple Android apps, focused WordPress / WooCommerce plugins and printable PDFs.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 26 26'%3E%3Crect width='26' height='26' rx='6' fill='%230B0E14'/%3E%3Ccircle cx='13' cy='13' r='10.5' fill='none' stroke='%237C5CFF' stroke-width='1.6'/%3E%3Cpath d='M8 13h3l1.5-4 3 8 1.5-4h1' fill='none' stroke='%233DDC97' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -28,7 +28,7 @@
   @keyframes blink{ 0%, 100%{ opacity: .4; } 50%{ opacity: 1; } }
 
   .strip{ border-bottom: 1px solid var(--line); background: var(--bg-soft); }
-  .strip .wrap{ display: flex; justify-content: space-between; padding-top: 22px; padding-bottom: 22px; font-size: 13px; color: var(--text-dim); flex-wrap: wrap; gap: 10px 24px; }
+  .strip .wrap{ display: flex; justify-content: space-between; padding-top: 22px; padding-bottom: 22px; font-size: 12.5px; color: var(--text-dim); flex-wrap: wrap; gap: 10px 16px; }
   .strip b{ color: var(--text); font-weight: 700; }
 
   .grid-2{ display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
@@ -44,10 +44,13 @@
   .product-list b{ display: block; color: var(--text); font-size: 15px; line-height: 1.3; }
   .product-list b a:hover{ color: var(--accent-2); }
   .product-list span{ font-size: 13px; color: var(--text-dim); }
+  .product-line.wide{ grid-column: 1 / -1; }
+  .product-line.wide .product-list{ display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 28px; }
   .product-line .links-row{ margin-top: auto; padding-top: 18px; }
 
   @media (max-width: 860px){
     .hero-grid, .grid-2{ grid-template-columns: 1fr; }
+    .product-line.wide .product-list{ grid-template-columns: 1fr; }
     .brain-wrap{ order: -1; }
     .brain-svg{ max-width: 200px; }
     .strip .wrap{ flex-direction: column; }
@@ -72,6 +75,7 @@
       <li><a href="./" aria-current="page">Home</a></li>
       <li><a href="apps/">Android apps</a></li>
       <li><a href="wpplugins/">WordPress plugins</a></li>
+      <li><a href="printables/">Printables</a></li>
       <li><a href="#approach">Approach</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
@@ -82,12 +86,13 @@
 <header class="hero">
   <div class="wrap hero-grid">
     <div>
-      <div class="eyebrow"><span class="dot"></span> Android apps · WordPress plugins</div>
+      <div class="eyebrow"><span class="dot"></span> Android apps · WordPress plugins · Printables</div>
       <h1 class="headline">The name is a joke. The <span class="accent">software</span> isn't.</h1>
-      <p class="sub">brainlessitc is a small, independent studio. We make simple Android apps for everyday life and focused WordPress &amp; WooCommerce plugins for online stores — each one built to do its job well, without the bloat.</p>
+      <p class="sub">brainlessitc is a small, independent studio. We make simple Android apps for everyday life, focused WordPress &amp; WooCommerce plugins for online stores and printable PDFs for home and family — each one built to do its job well, without the bloat.</p>
       <div class="actions">
         <a href="apps/" class="btn-primary">Android apps</a>
         <a href="wpplugins/" class="btn-ghost">WordPress plugins</a>
+        <a href="printables/" class="btn-ghost">Printables</a>
       </div>
     </div>
     <div class="brain-wrap" aria-hidden="true">
@@ -112,6 +117,7 @@
   <div class="wrap">
     <span><b>Android apps</b> on Google Play</span>
     <span><b>WordPress plugins</b> on WordPress.org</span>
+    <span><b>Printables</b> on Etsy</span>
     <span><b>Free to start</b> — Pro only when you need more</span>
     <span><b>Real support</b> from the people who built it</span>
   </div>
@@ -121,7 +127,7 @@
   <div class="wrap">
     <div class="sec-head">
       <h2>What we make</h2>
-      <p>Two product lines, one approach: small tools that solve one problem properly.</p>
+      <p>Three product lines, one approach: small tools that solve one problem properly.</p>
     </div>
     <div class="grid-2">
 
@@ -187,6 +193,63 @@
         <div class="links-row"><a href="wpplugins/">Plugins &amp; documentation →</a></div>
       </div>
 
+      <div class="product-line wide">
+        <div class="icon">🖨️</div>
+        <h3><a href="printables/">Printables</a></h3>
+        <p>Kids learning workbooks, family planners, coloring pages and party games as ready-to-print PDFs, sold in our Etsy shop.</p>
+        <ul class="product-list">
+          <li>
+            <img src="printables/images/kindergarten-learning-bundle.jpg" alt="" width="40" height="40" loading="lazy">
+            <div><b><a href="printables/kindergarten-learning-bundle/">Complete Kindergarten Learning Bundle</a></b><span>Five preschool workbooks in one 227-page PDF</span></div>
+          </li>
+          <li>
+            <img src="printables/images/fine-motor-skills-pack.jpg" alt="" width="40" height="40" loading="lazy">
+            <div><b><a href="printables/fine-motor-skills-pack/">Fine Motor Skills Pack</a></b><span>Tracing, mazes, dot-to-dot and scissor skills</span></div>
+          </li>
+          <li>
+            <img src="printables/images/preschool-math-activity-pack.jpg" alt="" width="40" height="40" loading="lazy">
+            <div><b><a href="printables/preschool-math-activity-pack/">Preschool Math Activity Pack</a></b><span>Counting, numbers 1–20, adding, shapes and patterns</span></div>
+          </li>
+          <li>
+            <img src="printables/images/cvc-phonics-workbook.jpg" alt="" width="40" height="40" loading="lazy">
+            <div><b><a href="printables/cvc-phonics-workbook/">CVC Phonics Learning Workbook</a></b><span>Short vowels, word families and first reading</span></div>
+          </li>
+          <li>
+            <img src="printables/images/alphabet-handwriting-pack.jpg" alt="" width="40" height="40" loading="lazy">
+            <div><b><a href="printables/alphabet-handwriting-pack/">Alphabet &amp; Handwriting Mastery Pack</a></b><span>Letter tracing from A to Z, step by step</span></div>
+          </li>
+          <li>
+            <img src="printables/images/kindergarten-readiness-kit.jpg" alt="" width="40" height="40" loading="lazy">
+            <div><b><a href="printables/kindergarten-readiness-kit/">Kindergarten Readiness Assessment Kit</a></b><span>Pre-K skills checklists and playful practice</span></div>
+          </li>
+          <li>
+            <img src="printables/images/plot-and-plenty-garden-planner.jpg" alt="" width="40" height="40" loading="lazy">
+            <div><b><a href="printables/plot-and-plenty-garden-planner/">Plot &amp; Plenty: Vegetable Garden Planner</a></b><span>Raised bed grids, seeds, planting and harvests</span></div>
+          </li>
+          <li>
+            <img src="printables/images/kinfolio-medical-records-organizer.jpg" alt="" width="40" height="40" loading="lazy">
+            <div><b><a href="printables/kinfolio-medical-records-organizer/">Kinfolio: Family Medical Records Organizer</a></b><span>Medical history, medications and appointments</span></div>
+          </li>
+          <li>
+            <img src="printables/images/care-relay-caregiver-binder.jpg" alt="" width="40" height="40" loading="lazy">
+            <div><b><a href="printables/care-relay-caregiver-binder/">The Care Relay Binder: Family Caregiver Planner</a></b><span>Shift handovers, routines and care logs</span></div>
+          </li>
+          <li>
+            <img src="printables/images/christmas-coloring-pages-70.jpg" alt="" width="40" height="40" loading="lazy">
+            <div><b><a href="printables/christmas-coloring-pages-70/">70 Cute Christmas Coloring Pages</a></b><span>Santa, kittens, puppies and Christmas trees</span></div>
+          </li>
+          <li>
+            <img src="printables/images/cozy-christmas-village-coloring-book.jpg" alt="" width="40" height="40" loading="lazy">
+            <div><b><a href="printables/cozy-christmas-village-coloring-book/">The Cozy Christmas Village Coloring Book</a></b><span>50 winter storybook scenes for kids and adults</span></div>
+          </li>
+          <li>
+            <img src="printables/images/cozy-christmas-bingo.jpg" alt="" width="40" height="40" loading="lazy">
+            <div><b><a href="printables/cozy-christmas-bingo/">Cozy Christmas Bingo</a></b><span>50 picture bingo cards with calling cards</span></div>
+          </li>
+        </ul>
+        <div class="links-row"><a href="printables/">All printables →</a></div>
+      </div>
+
     </div>
   </div>
 </section>
@@ -230,7 +293,7 @@
 <footer class="site">
   <div class="wrap">
     <span>© 2026 brainlessitc</span>
-    <span><a href="apps/">Android apps</a> · <a href="wpplugins/">WordPress plugins</a> · <a href="https://sites.google.com/view/brainlessitc/apps-privacy" target="_blank" rel="noopener">Privacy policy</a> · <a href="terms/">Terms of Service</a></span>
+    <span><a href="apps/">Android apps</a> · <a href="wpplugins/">WordPress plugins</a> · <a href="https://sites.google.com/view/brainlessitc/apps-privacy" target="_blank" rel="noopener">Privacy policy</a> · <a href="printables/">Printables</a> · <a href="terms/">Terms of Service</a></span>
   </div>
 </footer>
 

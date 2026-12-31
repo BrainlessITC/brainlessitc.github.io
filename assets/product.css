@@ -134,3 +134,22 @@
   .lb{ padding: 56px 10px; }
   .lb .lb-prev, .lb .lb-next{ top: auto; bottom: 14px; transform: none; }
 }
+
+/* PRINTABLES (Etsy products) */
+.dl-btn.shop{ background: #C74A0B; color: #fff; }
+.dl-btn.shop small{ color: rgba(255,255,255,.88); }
+.dl-btn.shop:hover{ background: #B04008; }
+.p-hero.shop .grid{ grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr); }
+.showcase{ border: 1px solid #2C3344; border-radius: 20px; padding: 10px; background: linear-gradient(160deg, #262C3B, #12161F); box-shadow: 0 30px 70px rgba(0,0,0,.45); max-width: 620px; margin: 0 auto; }
+.showcase > *{ display: block; width: 100%; height: auto; border-radius: 12px; }
+.showcase iframe{ aspect-ratio: 4 / 3; border: 0; background: #000; }
+.gallery.art{ grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.gallery.art.two{ grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.gallery.art button{ aspect-ratio: 4 / 3; }
+.gallery.art.square button{ aspect-ratio: 1; }
+@media (max-width: 860px){
+  .p-hero.shop .grid{ grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 760px){
+  .gallery.art, .gallery.art.two{ grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+}
